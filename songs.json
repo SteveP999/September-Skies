@@ -632,13 +632,13 @@
   },
   {
     "id": "september-skies-no-words-fill-the-page",
-    "num": "01",
+    "num": "28",
     "title": "No Words Fill the Page",
     "artist": "September Skies",
     "album": "One Move at a Time",
-    "trackNumber": 99,
-    "albumOrder": 99,
-    "albumCover": "",
+    "trackNumber": 28,
+    "albumOrder": 28,
+    "albumCover": "images/covers/september-skies-one-move-at-a-time-ALBUM-cover.png",
     "type": "single",
     "isLatest": true,
     "cover": "images/covers/september-skies-no-words-fill-the-page-cover.png",
@@ -649,6 +649,10 @@
     "includeOnHomepage": true,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   }
 ]
