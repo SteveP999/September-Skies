@@ -640,13 +640,13 @@
     "albumOrder": 28,
     "albumCover": "images/covers/september-skies-one-move-at-a-time-ALBUM-cover.png",
     "type": "single",
-    "isLatest": true,
+    "isLatest": false,
     "cover": "images/covers/september-skies-no-words-fill-the-page-cover.png",
     "audio": "https://www.dropbox.com/scl/fi/48kek1hr5pl20woyc41wr/september-skies-no-words-fill-the-page-MP3-mastered.mp3?rlkey=jqgfm1uz8ssgfijzt88xwoaz0&st=uy44n3hu&raw=1",
     "audioSrc": "https://www.dropbox.com/scl/fi/48kek1hr5pl20woyc41wr/september-skies-no-words-fill-the-page-MP3-mastered.mp3?rlkey=jqgfm1uz8ssgfijzt88xwoaz0&st=uy44n3hu&raw=1",
     "videos": [],
     "includeOnRadio": false,
-    "includeOnHomepage": true,
+    "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
     "streaming": {
@@ -654,5 +654,26 @@
       "apple": "",
       "youtubeMusic": ""
     }
+  },
+  {
+    "id": "september-skies-sunlight",
+    "num": "29",
+    "title": "Sunlight",
+    "artist": "September Skies",
+    "album": "One Move at a Time",
+    "trackNumber": 29,
+    "albumOrder": 29,
+    "albumCover": "",
+    "type": "single",
+    "isLatest": true,
+    "cover": "images/covers/september-skies-sunlight-cover.png",
+    "audio": "https://www.dropbox.com/scl/fi/frndlpup82wf7xd378vd4/september-skies-sunlight-MP3-mastered.mp3?rlkey=f1etubb3bigl0wz74gxz2qi0n&raw=1",
+    "audioSrc": "https://www.dropbox.com/scl/fi/frndlpup82wf7xd378vd4/september-skies-sunlight-MP3-mastered.mp3?rlkey=f1etubb3bigl0wz74gxz2qi0n&raw=1",
+    "videos": [],
+    "includeOnRadio": false,
+    "includeOnHomepage": true,
+    "explicit": false,
+    "tags": [],
+    "streaming": {}
   }
 ]
