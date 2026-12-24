@@ -2,11 +2,11 @@
   "artist": "September Skies",
   "latestUrl": "latest.json",
   "featuredTrack": {
-    "title": "No Words Fill the Page",
+    "title": "The Time Is Now",
     "artist": "September Skies",
     "album": "One Move at a Time",
-    "cover": "images/covers/september-skies-no-words-fill-the-page-cover.png",
-    "audioSrc": "https://www.dropbox.com/scl/fi/48kek1hr5pl20woyc41wr/september-skies-no-words-fill-the-page-MP3-mastered.mp3?rlkey=jqgfm1uz8ssgfijzt88xwoaz0&st=uy44n3hu&raw=1",
+    "cover": "images/covers/september-skies-the-time-is-now-cover.png",
+    "audioSrc": "https://www.dropbox.com/scl/fi/bq0r4wlwifdutpilgae59/september-skies-the-time-is-now-WAV-mastered.mp3?rlkey=3k67fifr3lvgbfzpko3t47cue&raw=1",
     "videos": []
   },
   "tracks": [

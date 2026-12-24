@@ -663,7 +663,7 @@
     "album": "One Move at a Time",
     "trackNumber": 29,
     "albumOrder": 29,
-    "albumCover": "",
+    "albumCover": "images/covers/september-skies-one-move-at-a-time-ALBUM-cover.png",
     "type": "single",
     "isLatest": false,
     "cover": "images/covers/september-skies-sunlight-cover.png",
@@ -674,17 +674,21 @@
     "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   },
   {
     "id": "september-skies-the-time-is-now",
-    "num": "29",
+    "num": "30",
     "title": "The Time Is Now",
     "artist": "September Skies",
     "album": "One Move at a Time",
     "trackNumber": 29,
     "albumOrder": 29,
-    "albumCover": "",
+    "albumCover": "images/covers/september-skies-one-move-at-a-time-ALBUM-cover.png",
     "type": "single",
     "isLatest": true,
     "cover": "images/covers/september-skies-the-time-is-now-cover.png",
@@ -695,6 +699,10 @@
     "includeOnHomepage": true,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   }
 ]
